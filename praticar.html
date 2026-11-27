@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pratique seus conhecimentos sobre tecnologia com os quizzes do EloTech.">
+
+    <title>Praticar | EloTech</title>
+
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/praticar.css">
+</head>
+
+<body>
+
+    <a class="skip-link" href="#conteudo">
+        Pular para o conteúdo
+    </a>
+
+    <header class="header">
+        <div class="container header-content">
+
+            <a class="logo" href="index.html" aria-label="EloTech, página inicial">
+                <span class="logo-symbol" aria-hidden="true">✳</span>
+                <span class="logo-name">EloTech</span>
+            </a>
+
+            <button class="menu-toggle" type="button"
+                aria-label="Abrir menu"
+                aria-controls="menu-principal"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav id="menu-principal" class="nav" aria-label="Navegação principal">
+
+                <a href="index.html">Início</a>
+
+                <a href="aprender.html">Aprender</a>
+
+                <a class="active" href="praticar.html" aria-current="page">
+                    Praticar
+                </a>
+
+                <a href="sobre.html">Sobre</a>
+
+            </nav>
+
+            <button id="fonte" class="font-button" type="button"
+                aria-label="Aumentar tamanho do texto">
+                Aumentar texto <span aria-hidden="true">A+</span>
+            </button>
+
+        </div>
+    </header>
+
+    <main id="conteudo">
+
+        <!-- Apresentação -->
+
+        <section class="practice-hero">
+
+            <div class="container">
+
+                <a class="back-link" href="index.html">
+                    ← Voltar ao início
+                </a>
+
+                <span class="eyebrow">APRENDER É PRATICAR</span>
+
+                <h1>Vamos testar seus conhecimentos?</h1>
+
+                <p>
+                    Coloque em prática o que aprendeu.
+                    Escolha um assunto, responda às perguntas
+                    e descubra novas formas de utilizar a tecnologia.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Escolha da categoria -->
+
+        <section id="selecao" class="section container">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">ESCOLHA UM ASSUNTO</span>
+
+                <h2>O que vamos praticar hoje?</h2>
+
+                <p>
+                    Cada quiz possui cinco perguntas.
+                    Responda com calma e aprenda com cada tentativa.
+                </p>
+
+            </div>
+
+            <div class="cards">
+
+                <article class="topic-card">
+
+                    <div class="topic-icon" aria-hidden="true">✉</div>
+
+                    <h3>WhatsApp</h3>
+
+                    <p>Mensagens, fotos, áudios e chamadas.</p>
+
+                    <span class="quiz-info">5 perguntas</span>
+
+                    <button class="start-quiz" data-quiz="whatsapp">
+                        Começar quiz →
+                    </button>
+
+                </article>
+
+                <article class="topic-card">
+
+                    <div class="topic-icon" aria-hidden="true">◎</div>
+
+                    <h3>Redes sociais</h3>
+
+                    <p>Facebook, Instagram e privacidade.</p>
+
+                    <span class="quiz-info">5 perguntas</span>
+
+                    <button class="start-quiz" data-quiz="redes">
+                        Começar quiz →
+                    </button>
+
+                </article>
+
+                <article class="topic-card">
+
+                    <div class="topic-icon" aria-hidden="true">♢</div>
+
+                    <h3>Segurança digital</h3>
+
+                    <p>Golpes, senhas e proteção de dados.</p>
+
+                    <span class="quiz-info">5 perguntas</span>
+
+                    <button class="start-quiz" data-quiz="seguranca">
+                        Começar quiz →
+                    </button>
+
+                </article>
+
+                <article class="topic-card">
+
+                    <div class="topic-icon" aria-hidden="true">▣</div>
+
+                    <h3>Serviços digitais</h3>
+
+                    <p>Pesquisas e serviços do cotidiano.</p>
+
+                    <span class="quiz-info">5 perguntas</span>
+
+                    <button class="start-quiz" data-quiz="servicos">
+                        Começar quiz →
+                    </button>
+
+                </article>
+
+            </div>
+
+            <div id="historico" class="history" hidden>
+
+                <h3>Seu último resultado</h3>
+
+                <p id="ultimo-resultado"></p>
+
+            </div>
+
+        </section>
+
+        <!-- Quiz -->
+
+        <section id="quiz" class="quiz-section container" hidden>
+
+            <div class="quiz-card">
+
+                <button id="sair-quiz" class="back-link" type="button">
+                    ← Voltar às categorias
+                </button>
+
+                <div class="quiz-header">
+
+                    <span id="quiz-categoria" class="eyebrow"></span>
+
+                    <span id="quiz-contador"></span>
+
+                </div>
+
+                <progress id="progresso" max="5" value="1"
+                    aria-label="Progresso do quiz">
+                </progress>
+
+                <h2 id="pergunta" tabindex="-1"></h2>
+
+                <div id="alternativas" class="alternatives"></div>
+
+                <div id="feedback" class="feedback"
+                    role="status" aria-live="polite" hidden>
+
+                    <h3 id="feedback-titulo"></h3>
+
+                    <p id="feedback-texto"></p>
+
+                </div>
+
+                <button id="proxima" class="button primary next-button"
+                    type="button" hidden>
+                    Próxima pergunta →
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Resultado -->
+
+        <section id="resultado" class="quiz-section container" hidden>
+
+            <div class="quiz-card result-card">
+
+                <div class="result-icon" aria-hidden="true">★</div>
+
+                <span class="eyebrow">QUIZ CONCLUÍDO</span>
+
+                <h2 id="resultado-titulo" tabindex="-1">
+                    Parabéns por praticar!
+                </h2>
+
+                <p id="resultado-categoria"></p>
+
+                <div class="score-circle">
+
+                    <strong id="pontuacao">0/5</strong>
+
+                    <span>Acertos</span>
+
+                </div>
+
+                <p id="resultado-mensagem"></p>
+
+                <div class="result-actions">
+
+                    <button id="refazer" class="button primary">
+                        Praticar novamente
+                    </button>
+
+                    <button id="outra-categoria" class="button secondary">
+                        Escolher outro assunto
+                    </button>
+
+                    <a id="revisar" class="button secondary" href="aprender.html">
+                        Revisar conteúdo
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div>
+
+                <a class="logo" href="index.html" aria-label="EloTech, página inicial">
+                    <span class="logo-symbol" aria-hidden="true">✳</span>
+                    <span class="logo-name">EloTech</span>
+                </a>
+
+                <p>Tecnologia mais perto de você.</p>
+
+            </div>
+
+            <p>Projeto acadêmico de extensão • 2026</p>
+
+        </div>
+
+    </footer>
+
+    <script src="js/global.js"></script>
+    <script src="js/perguntas.js"></script>
+    <script src="js/praticar.js"></script>
+
+</body>
+</html>

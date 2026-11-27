@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aprenda a utilizar a tecnologia com confiança e segurança.">
+
+    <title>Aprender | EloTech</title>
+
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/aprender.css">
+    
+</head>
+
+<body>
+
+    <a class="skip-link" href="#conteudo">
+        Pular para o conteúdo
+    </a>
+
+    <!-- Cabeçalho -->
+
+    <header class="header">
+        <div class="container header-content">
+
+            <a class="logo" href="index.html" aria-label="EloTech, página inicial">
+                <span class="logo-symbol" aria-hidden="true">✳</span>
+                <span class="logo-name">EloTech</span>
+            </a>
+
+            <button class="menu-toggle" type="button"
+                aria-label="Abrir menu"
+                aria-controls="menu-principal"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav id="menu-principal" class="nav" aria-label="Navegação principal">
+
+                <a href="index.html">Início</a>
+
+                <a class="active" href="aprender.html" aria-current="page">
+                    Aprender
+                </a>
+
+                <a href="praticar.html">Praticar</a>
+
+                <a href="sobre.html">Sobre</a>
+
+            </nav>
+
+            <button id="fonte" class="font-button" type="button"
+                aria-label="Aumentar tamanho do texto">
+                Aumentar texto <span aria-hidden="true">A+</span>
+            </button>
+
+        </div>
+    </header>
+
+    <main id="conteudo">
+
+        <!-- Apresentação -->
+
+        <section class="learning-hero">
+
+            <div class="container">
+
+                <a class="back-link" href="index.html">
+                    ← Voltar ao início
+                </a>
+
+                <span class="eyebrow">
+                    CONHECIMENTO AO SEU ALCANCE
+                </span>
+
+                <h1>Aprenda no seu ritmo.</h1>
+
+                <p>
+                    Pequenos passos para utilizar a tecnologia
+                    com mais confiança, segurança e autonomia.
+                    Escolha um assunto e comece a aprender.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Categorias -->
+
+        <section class="section container learning-section">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">EXPLORE OS CONTEÚDOS</span>
+
+                <h2>O que você deseja aprender?</h2>
+
+                <p>
+                    Escolha um dos assuntos abaixo.
+                    Não tenha pressa, cada aprendizado importa.
+                </p>
+
+            </div>
+
+            <div class="cards">
+
+                <article class="topic-card">
+
+                    <div class="topic-icon" aria-hidden="true">✉</div>
+
+                    <h3>WhatsApp</h3>
+
+                    <p>
+                        Aprenda a enviar mensagens, fotos,
+                        áudios e realizar chamadas.
+                    </p>
+
+                    <button class="category-button"
+                        data-category="whatsapp"
+                        aria-controls="whatsapp"
+                        aria-expanded="false">
+                        Ver tutoriais →
+                    </button>
+
+                </article>
+
+                <article class="topic-card">
+
+                    <div class="topic-icon" aria-hidden="true">◎</div>
+
+                    <h3>Redes sociais</h3>
+
+                    <p>
+                        Descubra como utilizar o Facebook
+                        e o Instagram.
+                    </p>
+
+                    <button class="category-button"
+                        data-category="redes"
+                        aria-controls="redes"
+                        aria-expanded="false">
+                        Ver tutoriais →
+                    </button>
+
+                </article>
+
+                <article class="topic-card">
+
+                    <div class="topic-icon" aria-hidden="true">♢</div>
+
+                    <h3>Segurança digital</h3>
+
+                    <p>
+                        Aprenda a identificar golpes
+                        e proteger suas informações.
+                    </p>
+
+                    <button class="category-button"
+                        data-category="seguranca"
+                        aria-controls="seguranca"
+                        aria-expanded="false">
+                        Ver tutoriais →
+                    </button>
+
+                </article>
+
+                <article class="topic-card">
+
+                    <div class="topic-icon" aria-hidden="true">▣</div>
+
+                    <h3>Serviços digitais</h3>
+
+                    <p>
+                        Utilize a internet para facilitar
+                        atividades do cotidiano.
+                    </p>
+
+                    <button class="category-button"
+                        data-category="servicos"
+                        aria-controls="servicos"
+                        aria-expanded="false">
+                        Ver tutoriais →
+                    </button>
+
+                </article>
+
+            </div>
+
+            <!-- Tutoriais -->
+
+            <div id="tutoriais" class="tutorials-area">
+
+                <!-- WhatsApp -->
+
+                <section id="whatsapp" class="tutorial-panel" hidden>
+
+                    <span class="eyebrow">COMUNICAÇÃO</span>
+
+                    <h2 tabindex="-1">Aprendendo a usar o WhatsApp</h2>
+
+                    <p>Aprenda a conversar com familiares e amigos.</p>
+
+                    <details class="tutorial">
+
+                        <summary>Como enviar uma mensagem</summary>
+
+                        <div class="tutorial-content">
+
+                            <ol>
+                                <li>Abra o aplicativo WhatsApp.</li>
+                                <li>Escolha o contato com quem deseja conversar.</li>
+                                <li>Toque no espaço para escrever a mensagem.</li>
+                                <li>Digite o que deseja dizer.</li>
+                                <li>Toque no botão de enviar.</li>
+                            </ol>
+
+                        </div>
+
+                    </details>
+
+                    <details class="tutorial">
+
+                        <summary>Como enviar uma foto</summary>
+
+                        <div class="tutorial-content">
+
+                            <ol>
+                                <li>Abra uma conversa no WhatsApp.</li>
+                                <li>Toque no ícone de clipe ou no botão de adicionar.</li>
+                                <li>Selecione a opção de fotos ou galeria.</li>
+                                <li>Escolha a foto desejada.</li>
+                                <li>Confira a imagem e toque em enviar.</li>
+                            </ol>
+
+                        </div>
+
+                    </details>
+
+                    <details class="tutorial">
+
+                        <summary>Como enviar uma mensagem de áudio</summary>
+
+                        <div class="tutorial-content">
+
+                            <ol>
+                                <li>Abra uma conversa.</li>
+                                <li>Localize o ícone de microfone.</li>
+                                <li>Pressione e mantenha o botão pressionado.</li>
+                                <li>Fale a mensagem que deseja enviar.</li>
+                                <li>Solte o botão para enviar o áudio.</li>
+                            </ol>
+
+                        </div>
+
+                    </details>
+
+                    <details class="tutorial">
+
+                        <summary>Como realizar uma chamada de vídeo</summary>
+
+                        <div class="tutorial-content">
+
+                            <ol>
+                                <li>Abra a conversa com a pessoa desejada.</li>
+                                <li>Toque no ícone de câmera de vídeo.</li>
+                                <li>Aguarde a pessoa atender.</li>
+                                <li>Para encerrar, toque no botão vermelho.</li>
+                            </ol>
+
+                        </div>
+
+                    </details>
+
+                </section>
+
+                <!-- Redes sociais -->
+
+                <section id="redes" class="tutorial-panel" hidden>
+
+                    <span class="eyebrow">CONEXÃO</span>
+
+                    <h2 tabindex="-1">Conhecendo as redes sociais</h2>
+
+                    <p>Descubra novas formas de se conectar com outras pessoas.</p>
+
+                    <details class="tutorial">
+
+                        <summary>Como encontrar amigos no Facebook</summary>
+
+                        <div class="tutorial-content">
+
+                            <ol>
+                                <li>Abra o aplicativo Facebook.</li>
+                                <li>Toque no ícone de pesquisa.</li>
+                                <li>Digite o nome da pessoa.</li>
+                                <li>Confira se o perfil pertence à pessoa que você conhece.</li>
+                                <li>Toque em adicionar amigo, se desejar.</li>
+                            </ol>
+
+                        </div>
+
+                    </details>
+
+                    <details class="tutorial">
+
+                        <summary>Como seguir alguém no Instagram</summary>
+
+                        <div class="tutorial-content">
+
+                            <ol>
+                                <li>Abra o aplicativo Instagram.</li>
+                                <li>Toque no ícone de lupa.</li>
+                                <li>Pesquise o nome da pessoa.</li>
+                                <li>Abra o perfil desejado.</li>
+                                <li>Toque no botão Seguir.</li>
+                            </ol>
+
+                        </div>
+
+                    </details>
+
+                    <details class="tutorial">
+
+                        <summary>Como proteger sua privacidade</summary>
+
+                        <div class="tutorial-content">
+
+                            <ol>
+                                <li>Acesse seu perfil no aplicativo.</li>
+                                <li>Abra o menu de configurações.</li>
+                                <li>Procure as opções de privacidade.</li>
+                                <li>Verifique quem pode visualizar suas publicações.</li>
+                                <li>Evite divulgar endereço, documentos e telefone publicamente.</li>
+                            </ol>
+
+                        </div>
+
+                    </details>
+
+                </section>
+
+                <!-- Segurança digital -->
+
+                <section id="seguranca" class="tutorial-panel" hidden>
+
+                    <span class="eyebrow">PROTEÇÃO</span>
+
+                    <h2 tabindex="-1">Navegando com segurança</h2>
+
+                    <p>Conheça cuidados importantes para se proteger na internet.</p>
+
+                    <details class="tutorial">
+
+                        <summary>Como identificar mensagens suspeitas</summary>
+
+                        <div class="tutorial-content">
+
+                            <p>Desconfie de mensagens que:</p>
+
+                            <ul>
+                                <li>Prometem dinheiro ou prêmios inesperados.</li>
+                                <li>Solicitam senhas ou dados pessoais.</li>
+                                <li>Apresentam links desconhecidos.</li>
+                                <li>Exigem que você tome uma decisão urgente.</li>
+                            </ul>
+
+                            <div class="tutorial-tip">
+                                Na dúvida, não clique em links e confirme
+                                a informação por um canal oficial.
+                            </div>
+
+                        </div>
+
+                    </details>
+
+                    <details class="tutorial">
+
+                        <summary>Como criar senhas mais seguras</summary>
+
+                        <div class="tutorial-content">
+
+                            <ul>
+                                <li>Utilize senhas longas e difíceis de adivinhar.</li>
+                                <li>Evite utilizar datas de nascimento.</li>
+                                <li>Não utilize a mesma senha em várias contas.</li>
+                                <li>Não compartilhe suas senhas com outras pessoas.</li>
+                                <li>Ative a verificação em duas etapas quando disponível.</li>
+                            </ul>
+
+                        </div>
+
+                    </details>
+
+                    <details class="tutorial">
+
+                        <summary>Como evitar golpes envolvendo Pix</summary>
+
+                        <div class="tutorial-content">
+
+                            <ul>
+                                <li>Confira o nome do destinatário antes de transferir.</li>
+                                <li>Desconfie de pedidos urgentes de dinheiro.</li>
+                                <li>Confirme pedidos de familiares por um telefone que você já conhece.</li>
+                                <li>Nunca informe códigos ou senhas bancárias.</li>
+                                <li>Utilize apenas o aplicativo oficial do seu banco.</li>
+                            </ul>
+
+                        </div>
+
+                    </details>
+
+                </section>
+
+                <!-- Serviços digitais -->
+
+                <section id="servicos" class="tutorial-panel" hidden>
+
+                    <span class="eyebrow">AUTONOMIA</span>
+
+                    <h2 tabindex="-1">Utilizando serviços digitais</h2>
+
+                    <p>Aprenda a utilizar recursos úteis no seu cotidiano.</p>
+
+                    <details class="tutorial">
+
+                        <summary>Como pesquisar informações na internet</summary>
+
+                        <div class="tutorial-content">
+
+                            <ol>
+                                <li>Abra o navegador do seu celular.</li>
+                                <li>Toque na barra de pesquisa.</li>
+                                <li>Digite o assunto que deseja pesquisar.</li>
+                                <li>Toque em pesquisar.</li>
+                                <li>Prefira informações de fontes confiáveis.</li>
+                            </ol>
+
+                        </div>
+
+                    </details>
+
+                    <details class="tutorial">
+
+                        <summary>Como consultar a previsão do tempo</summary>
+
+                        <div class="tutorial-content">
+
+                            <ol>
+                                <li>Abra o navegador ou aplicativo Google.</li>
+                                <li>Digite previsão do tempo e o nome da sua cidade.</li>
+                                <li>Toque em pesquisar.</li>
+                                <li>Confira a temperatura e a possibilidade de chuva.</li>
+                            </ol>
+
+                        </div>
+
+                    </details>
+
+                    <details class="tutorial">
+
+                        <summary>Como acessar serviços de saúde pela internet</summary>
+
+                        <div class="tutorial-content">
+
+                            <ol>
+                                <li>Procure o site ou aplicativo oficial do serviço de saúde.</li>
+                                <li>Verifique se existe a opção de agendamento.</li>
+                                <li>Siga as instruções apresentadas pelo serviço.</li>
+                                <li>Confira as informações antes de confirmar.</li>
+                            </ol>
+
+                            <div class="tutorial-tip">
+                                A disponibilidade de agendamento depende
+                                do serviço de saúde e da sua região.
+                            </div>
+
+                        </div>
+
+                    </details>
+
+                </section>
+
+            </div>
+
+        </section>
+
+        <!-- Incentivo à prática -->
+
+        
+        <section class="learning-practice">
+
+            <div class="container">
+
+                <span class="eyebrow">CONTINUE APRENDENDO</span>
+
+                <h2>Cada pequeno passo faz a diferença.</h2>
+
+                <p>
+                    Praticar é uma das melhores formas de aprender.
+                    Teste seus conhecimentos com nossos quizzes
+                    interativos e descubra o quanto você já aprendeu.
+                </p>
+
+                <a class="button primary" href="praticar.html">
+                    Começar a praticar →
+                </a>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+    <!-- Rodapé -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div>
+
+                <a class="logo" href="index.html" aria-label="EloTech, página inicial">
+                    <span class="logo-symbol" aria-hidden="true">✳</span>
+                    <span class="logo-name">EloTech</span>
+                </a>
+
+                <p>Tecnologia mais perto de você.</p>
+
+            </div>
+
+            <p>Projeto acadêmico de extensão • 2026</p>
+
+        </div>
+
+    </footer>
+
+    <script src="js/global.js"></script>
+    <script src="js/aprender.js"></script>
+
+</body>
+</html>

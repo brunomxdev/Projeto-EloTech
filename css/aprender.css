@@ -1,0 +1,241 @@
+/* ===================================
+   APRESENTAÇÃO DA PÁGINA
+=================================== */
+
+.learning-hero {
+    background-color: var(--soft);
+    padding: 65px 0 75px;
+}
+
+.back-link {
+    display: block;
+    width: fit-content;
+    color: var(--blue);
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.learning-hero h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    letter-spacing: -0.045em;
+    line-height: 1.15;
+    margin: 15px 0 20px;
+}
+
+.learning-hero p {
+    max-width: 650px;
+    font-size: 1.15rem;
+    color: var(--muted);
+    margin-bottom: 0;
+}
+
+.learning-section {
+    padding-top: 65px;
+    padding-bottom: 75px;
+}
+
+/* ===================================
+   BOTÕES DAS CATEGORIAS
+=================================== */
+
+.category-button {
+    width: 100%;
+    min-height: 48px;
+    margin-top: auto;
+    padding: 12px 15px;
+    background-color: var(--soft);
+    color: var(--blue);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.category-button:hover,
+.category-button.active {
+    background-color: var(--blue);
+    color: var(--white);
+    border-color: var(--blue);
+}
+
+.topic-card:has(.category-button.active) {
+    border-color: var(--blue);
+}
+
+/* ===================================
+   ÁREA DE TUTORIAIS
+=================================== */
+
+.tutorial-panel {
+    margin-top: 65px;
+    scroll-margin-top: 30px;
+}
+
+.tutorial-panel[hidden] {
+    display: none;
+}
+
+.tutorial-panel h2 {
+    margin: 12px 0;
+}
+
+.tutorial-panel > p {
+    color: var(--muted);
+    font-size: 1.08rem;
+    margin-bottom: 28px;
+}
+
+.tutorial {
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    margin-bottom: 15px;
+    background-color: var(--white);
+    overflow: hidden;
+}
+
+/* Título do tutorial */
+
+.tutorial summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 22px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 1.08rem;
+    list-style: none;
+}
+
+.tutorial summary::-webkit-details-marker {
+    display: none;
+}
+
+.tutorial summary::after {
+    content: "+";
+    font-size: 1.5rem;
+    color: var(--blue);
+    flex-shrink: 0;
+}
+
+.tutorial[open] summary::after {
+    content: "−";
+}
+
+.tutorial summary:hover,
+.tutorial[open] summary {
+    background-color: var(--soft);
+}
+
+.tutorial summary:focus-visible {
+    outline: 3px solid #e5a63d;
+    outline-offset: -4px;
+}
+
+/* Conteúdo do tutorial */
+
+.tutorial-content {
+    padding: 20px 25px;
+    border-top: 1px solid var(--line);
+    color: var(--ink);
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+.tutorial-content ol,
+.tutorial-content ul {
+    padding-left: 25px;
+    margin: 5px 0;
+}
+
+.tutorial-content li {
+    padding-left: 5px;
+    margin-bottom: 12px;
+}
+
+.tutorial-content li:last-child {
+    margin-bottom: 0;
+}
+
+/* Dicas e orientações */
+
+.tutorial-tip {
+    margin-top: 22px;
+    padding: 18px;
+    background-color: var(--soft);
+    border-left: 4px solid var(--blue);
+    border-radius: 6px;
+    color: var(--ink);
+}
+
+/* ===================================
+   INCENTIVO À PRÁTICA
+=================================== */
+
+.learning-practice {
+    background-color: var(--soft);
+    text-align: center;
+    padding: 70px 0;
+}
+
+.learning-practice h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    letter-spacing: -0.04em;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.learning-practice p {
+    max-width: 650px;
+    margin: 20px auto 30px;
+    color: var(--muted);
+    font-size: 1.08rem;
+}
+
+/* ===================================
+   RESPONSIVIDADE
+=================================== */
+
+@media (max-width: 680px) {
+
+    .learning-hero {
+        padding: 40px 0 50px;
+    }
+
+    .learning-section {
+        padding-top: 45px;
+        padding-bottom: 50px;
+    }
+
+    .tutorial-panel {
+        margin-top: 40px;
+    }
+
+    .tutorial summary {
+        padding: 18px;
+    }
+
+    .tutorial-content {
+        padding: 18px;
+    }
+
+    .learning-practice {
+        padding: 50px 0;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .category-button {
+        transition: none;
+    }
+
+}

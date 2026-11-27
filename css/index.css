@@ -1,0 +1,330 @@
+/* ===================================
+   BANNER PRINCIPAL
+=================================== */
+
+.hero {
+    min-height: 590px;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 50px;
+    padding-top: 72px;
+    padding-bottom: 80px;
+}
+
+.hero h1 {
+    font-family: 'Manrope', sans-serif;
+    line-height: 1.15;
+    letter-spacing: -0.045em;
+    font-size: clamp(2.8rem, 5vw, 4.5rem);
+    margin: 18px 0 22px;
+    max-width: 620px;
+}
+
+.hero h1 em {
+    font-style: normal;
+    color: var(--blue);
+}
+
+.hero p {
+    font-size: 1.15rem;
+    max-width: 570px;
+    color: var(--muted);
+}
+
+.hero-actions {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+/* ===================================
+   ILUSTRAÇÃO DO CELULAR
+=================================== */
+
+.hero-art {
+    height: 420px;
+    position: relative;
+    display: grid;
+    place-items: center;
+}
+
+.art-circle {
+    position: absolute;
+    width: 380px;
+    height: 380px;
+    max-width: 100%;
+    border-radius: 50%;
+    background: #e9f3fc;
+}
+
+.phone {
+    position: relative;
+    width: 205px;
+    height: 350px;
+    background: #fff;
+    border: 9px solid #233f5f;
+    border-radius: 34px;
+    box-shadow: 0 25px 55px #17385a24;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    transform: rotate(-5deg);
+}
+
+.phone-top {
+    width: 58px;
+    height: 7px;
+    border-radius: 20px;
+    background: #233f5f;
+    margin-bottom: 44px;
+}
+
+.phone-icon {
+    background: #d9eee7;
+    color: #167452;
+    border-radius: 50%;
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.phone-title {
+    font-weight: 800;
+    margin-top: 18px;
+    font-size: 1rem;
+}
+
+.phone-line {
+    height: 7px;
+    background: #e8eef3;
+    width: 130px;
+    border-radius: 10px;
+    margin-top: 13px;
+}
+
+.phone-line.short {
+    width: 90px;
+    margin-top: 8px;
+}
+
+.phone-pill {
+    background: #1c477e;
+    color: white;
+    border-radius: 8px;
+    padding: 9px 12px;
+    font-size: 0.7rem;
+    margin-top: 22px;
+}
+
+.floating-card {
+    position: absolute;
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 13px;
+    box-shadow: 0 12px 25px #193b571a;
+    padding: 13px 16px;
+    font-size: 0.83rem;
+    font-weight: 700;
+}
+
+.top-card {
+    top: 65px;
+    left: 0;
+}
+
+.bottom-card {
+    right: 0;
+    bottom: 60px;
+}
+
+/* ===================================
+   LINKS DOS CARTÕES
+=================================== */
+
+.topic-link {
+    display: inline-block;
+    width: fit-content;
+    margin-top: auto;
+    color: var(--blue);
+    font-weight: 700;
+    padding: 8px 0;
+}
+
+.topic-link:hover {
+    text-decoration: underline;
+}
+
+/* ===================================
+   SEÇÃO PRATICAR
+=================================== */
+
+.practice-section {
+    background: var(--soft);
+    padding: 85px 0;
+}
+
+.practice-section h2 {
+    font-family: 'Manrope', sans-serif;
+    line-height: 1.15;
+    letter-spacing: -0.045em;
+    font-size: clamp(2rem, 3.5vw, 2.8rem);
+    margin: 12px 0;
+}
+
+.practice-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.practice-content p {
+    color: var(--muted);
+    max-width: 520px;
+    font-size: 1.07rem;
+}
+
+/* ===================================
+   PRÉVIA DO QUIZ
+=================================== */
+
+.quiz-preview {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 16px 35px #1b42620e;
+    max-width: 440px;
+    width: 100%;
+    justify-self: center;
+}
+
+.quiz-dots {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 22px;
+}
+
+.quiz-dots span {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #b3c9df;
+}
+
+.quiz-dots span:first-child {
+    background: var(--blue);
+}
+
+.quiz-preview strong {
+    font-family: 'Manrope', sans-serif;
+    font-size: 1.35rem;
+}
+
+.quiz-line {
+    height: 8px;
+    background: #e9eef4;
+    width: 70%;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.quiz-option {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 12px;
+    margin-top: 10px;
+    font-size: 0.87rem;
+}
+
+.quiz-option.selected {
+    background: #eaf5ef;
+    border-color: #b9ddc9;
+    color: #286b4a;
+}
+
+/* ===================================
+   SOBRE O PROJETO
+=================================== */
+
+.about {
+    max-width: 850px;
+    text-align: center;
+}
+
+.about p {
+    max-width: 740px;
+    margin: 18px auto;
+    color: var(--muted);
+    font-size: 1.08rem;
+}
+
+/* ===================================
+   RESPONSIVIDADE
+=================================== */
+
+@media (max-width: 900px) {
+
+    .hero {
+        gap: 20px;
+    }
+
+    .floating-card {
+        font-size: 0.72rem;
+    }
+
+}
+
+@media (max-width: 680px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 60px;
+        padding-bottom: 40px;
+        min-height: 0;
+    }
+
+    .hero h1 {
+        font-size: clamp(2.5rem, 10vw, 3.5rem);
+    }
+
+    .hero-art {
+        height: 340px;
+    }
+
+    .art-circle {
+        width: 290px;
+        height: 290px;
+    }
+
+    .phone {
+        transform: scale(0.82) rotate(-5deg);
+    }
+
+    .top-card {
+        top: 35px;
+    }
+
+    .bottom-card {
+        bottom: 35px;
+    }
+
+    .practice-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .practice-section {
+        padding: 65px 0;
+    }
+
+}
+
+.about .button {
+    margin-top: 15px;
+}
